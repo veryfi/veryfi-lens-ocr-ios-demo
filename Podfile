@@ -8,7 +8,7 @@ target 'LensOCRDemo' do
   use_frameworks!
 
   # Pods for LensOCRDemo
-  pod 'VeryfiLens-OCR', '3.0.29.4'
+  pod 'VeryfiLens-OCR', '3.0.31.5'
 end
 
 post_install do |installer|
